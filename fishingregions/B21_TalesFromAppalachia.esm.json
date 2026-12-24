@@ -1,0 +1,7 @@
+{
+  "regions": [
+    {"name": "Commonwealth", "place": "Fallout4.esm:00003C", "region": "LocRegionForestFloodlands"},
+    {"name": "Far Harbor", "place": "DLCCoast.esm:000B0F", "region": "LocRegionSwampForest"},
+    {"name": "Nuka-World", "place": "DLCNukaWorld.esm:00290F", "region": "LocRegionToxicValley"}
+  ]
+}

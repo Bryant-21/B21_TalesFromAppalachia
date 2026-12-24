@@ -1,0 +1,15 @@
+{
+  "slot": "020102:B21_TalesFromAppalachia.esm",
+  "armorKeywords": ["24A0B8:Fallout4.esm", "3E9D67:SeventySix.esm"],
+  "models": [
+    {
+      "id": "fo76.pipboy2000",
+      "name": "Pip-Boy 2000 Mk VI",
+      "addon": "044FB1:SeventySix.esm",
+      "omod": "020104:B21_TalesFromAppalachia.esm",
+      "actorKeyword": "020101:B21_TalesFromAppalachia.esm",
+      "paintAttachPoint": "3E9D9C:SeventySix.esm",
+      "style": "fo76"
+    }
+  ]
+}

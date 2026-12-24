@@ -1,0 +1,2240 @@
+{
+  "_comment": "Tales' Fallout 76 legendary content for B21_Legendary: FO76 star tiers, crafting associations, discovered effects and enemy rank abilities. Installed to F4SE/Plugins/B21_Legendary/legendary/effects. The Fallout 4 and Far Harbor effects (their slot and crafting association, applied in memory) are written by tools/sync_legendary_crafting.py.",
+  "tiers": [
+    {
+      "slot": 1,
+      "plugin": "SeventySix.esm",
+      "formId": "0x1E32C8"
+    },
+    {
+      "slot": 2,
+      "plugin": "SeventySix.esm",
+      "formId": "0x4E89A8"
+    },
+    {
+      "slot": 3,
+      "plugin": "SeventySix.esm",
+      "formId": "0x4E89A9"
+    },
+    {
+      "slot": 4,
+      "plugin": "SeventySix.esm",
+      "formId": "0x4E89AA"
+    },
+    {
+      "slot": 5,
+      "plugin": "SeventySix.esm",
+      "formId": "0x4E89AB"
+    }
+  ],
+  "crafting": {
+    "weapon": "SeventySix.esm|0x787E6E",
+    "ranged": "SeventySix.esm|0x5FF5F5",
+    "melee": "SeventySix.esm|0x60D1A6",
+    "armor": "SeventySix.esm|0x5FF5F6",
+    "powerArmor": "SeventySix.esm|0x5FF5F7"
+  },
+  "discoverPlugins": [
+    "SeventySix.esm"
+  ],
+  "effects": [
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x1F1E0B",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "zzz_mod_PowerArmor_Legendary_Any_Low_Weight"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x606252",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor3_Defenders"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x606253",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor1_ResistancesMutation"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x606254",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor2_StatStrength"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x606255",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor2_StatLuck"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x606256",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor2_StatIntelligence"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x606257",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor1_ResistancesInverseHealth"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x606258",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor2_StatPerception"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x606259",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor1_LessDMGPlayers"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x60625A",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor3_Durability"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x60625B",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor1_ResistancesNight"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x60625C",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor3_LessDamageSprinting"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x60625D",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor1_HealthRegen"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x60625E",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor1_LessDMGGhouls"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x60625F",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor1_LowHealthTriggersStimpak"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x606260",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor2_StatEndurance"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x606261",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor2_StatCharisma"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x606263",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor2_StatAgility"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x606264",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor2_RadResistance"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x606265",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor1_LessDMGSuperMutants"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x606266",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor1_LessDMGBugs"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x606267",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor2_PoisonResistance"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x606268",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor1_Chameleon"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x606269",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor1_CloakOnMelee"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x60626A",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor2_DiseaseResistance"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x60626B",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor3_WeightWeapons"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x60626C",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor3_WeightJunk"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x60626D",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor1_LessDmgScorched"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x60626E",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor2_APRegen"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x60626F",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor3_WeightFoodDrinkChems"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x606270",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor3_WeightAmmo"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x606273",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor3_LockPick"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x606274",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor1_LessDMGAnimals"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x606275",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor1_LessDMGRobots"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x606276",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor1_ResistancesProportionalHealth"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x606277",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor3_LessDamageStandStill"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x6069A7",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor2_Glutton"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x606B3A",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor2_Fireproof"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x606B6E",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor3_RadsRegen"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x606B70",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor2_CryoResistance"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x606DE3",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor1_Overeater"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x608374",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor3_Electrified"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x608375",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor3_Toxic"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x608376",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor3_Burning"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x608377",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor3_Frozen"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x60893D",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor1_ResistancesProportionalCaps"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x609C45",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor3_IncreaseHealing"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x609E50",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor2_ReduceExplosionDamage"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x7904F0",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "modcol_Legendary_Crafting_PowerArmor1"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x7904F1",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "modcol_Legendary_Crafting_PowerArmor2"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x7904F2",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "modcol_Legendary_Crafting_PowerArmor3"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x792A29",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor4_Propelling"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x792A2B",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor4_ChooChoo"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x792A33",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor4_RadioactivePowered"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x792A35",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor4_Reflective"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x792A3A",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor4_Scanners"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x7A0D34",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "modcol_Legendary_Crafting_PowerArmor4"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x7A74C2",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor4_BattleLoaders"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x7A74C4",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor4_Miasma"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x7A74C6",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor4_LimitBreak"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x7A74C7",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor4_Tanky"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x7A74C8",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "P62_mod_Legendary_PowerArmor4_StaggerProof"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x7A74CB",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor4_Runner"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x7A74CD",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor4_Bruiser"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x7A74CE",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor4_Ranger"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x7A74D0",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor4_Sawbones"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x7ACD6E",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor4_Rejuvenators"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x7ACE4F",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor4_Aegis"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x7ACEB2",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor4_Stalwarts"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x80F54E",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor1_Adrenal"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x80F856",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "P62_mod_Legendary_PowerArmor4_Crusaders"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x80F9C3",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "P62_mod_Legendary_PowerArmor4_Metabolic"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x813222",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "P62_mod_Legendary_PowerArmor4_OverLoaders"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x8154EF",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "P62_mod_Legendary_PowerArmor4_Voltaic"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x83E316",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor1_Lucid"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x83E318",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor3_Healthy"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x83E319",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor3_Active"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x8493E7",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor2_Elementalist"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x850F7A",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor2_Rushing"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x850F7B",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "mod_Legendary_PowerArmor2_PainKiller"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x853B65",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "BOUNTY_modcol_Legendary_Crafting_PowerArmor2"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x853B66",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "BOUNTY_modcol_Legendary_Crafting_PowerArmor3"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x853B67",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "BOUNTY_modcol_Legendary_Crafting_PowerArmor1"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x85B999",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "HTO_mod_Legendary_PowerArmor4_Raging"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x85B99C",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "HTO_mod_Legendary_PowerArmor4_Haulers"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x85B99D",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "HTO_mod_Legendary_PowerArmor4_Vector"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x863AA0",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "RA_modcol_Legendary_Crafting_PowerArmor4"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x88853E",
+      "targetTypes": [
+        "powerArmor"
+      ],
+      "_reason": "HTO_modcol_Legendary_Crafting_PowerArmor4"
+    },
+    {
+      "plugin": "DLCCoast.esm",
+      "formId": "0x00DA91",
+      "slots": [
+        2
+      ],
+      "targetTypes": [
+        "weapon"
+      ],
+      "craftingAssociation": "ranged",
+      "_reason": "dlc03_mod_Legendary_Weapon_FinalBulletDealsIncreasedDamage (Defiant)"
+    },
+    {
+      "plugin": "DLCCoast.esm",
+      "formId": "0x00DA93",
+      "slots": [
+        2
+      ],
+      "targetTypes": [
+        "weapon"
+      ],
+      "craftingAssociation": "melee",
+      "_reason": "dlc03_mod_Legendary_Weapon_SuccessfulBlockFreezes (Frigid)"
+    },
+    {
+      "plugin": "DLCCoast.esm",
+      "formId": "0x00DA94",
+      "slots": [
+        2
+      ],
+      "targetTypes": [
+        "weapon"
+      ],
+      "craftingAssociation": "melee",
+      "_reason": "dlc03_mod_Legendary_Weapon_SuccessfulBlockDisarms (Duelist's)"
+    },
+    {
+      "plugin": "DLCCoast.esm",
+      "formId": "0x00DA96",
+      "slots": [
+        2
+      ],
+      "targetTypes": [
+        "weapon"
+      ],
+      "craftingAssociation": "ranged",
+      "_reason": "dlc03_mod_Legendary_Weapon_FinalBulletSlowsTime (Resolute)"
+    },
+    {
+      "plugin": "DLCCoast.esm",
+      "formId": "0x00DA97",
+      "slots": [
+        2
+      ],
+      "targetTypes": [
+        "weapon"
+      ],
+      "craftingAssociation": "melee",
+      "_reason": "dlc03_mod_Legendary_Weapon_SuccessfulBlockBurns (Blazing)"
+    },
+    {
+      "plugin": "DLCCoast.esm",
+      "formId": "0x00DA99",
+      "slots": [
+        2
+      ],
+      "targetTypes": [
+        "weapon"
+      ],
+      "craftingAssociation": "ranged",
+      "_reason": "dlc03_mod_Legendary_Weapon_IronSightsSlowTime (Deadeye)"
+    },
+    {
+      "plugin": "DLCCoast.esm",
+      "formId": "0x0107AE",
+      "slots": [
+        2
+      ],
+      "targetTypes": [
+        "armor"
+      ],
+      "craftingAssociation": "armor",
+      "_reason": "dlc03_mod_Legendary_Armor_ChanceToBurnMeleeAttacker (Incendiary)"
+    },
+    {
+      "plugin": "DLCCoast.esm",
+      "formId": "0x0107AF",
+      "slots": [
+        2
+      ],
+      "targetTypes": [
+        "armor"
+      ],
+      "craftingAssociation": "armor",
+      "_reason": "dlc03_mod_Legendary_Armor_ChanceToFreezeMeleeAttacker (Cryogenic)"
+    },
+    {
+      "plugin": "DLCCoast.esm",
+      "formId": "0x010B86",
+      "slots": [
+        1
+      ],
+      "targetTypes": [
+        "armor"
+      ],
+      "craftingAssociation": "armor",
+      "_reason": "DLC03_mod_Legendary_Armor_RadsIncreaseStrength (Rad Powered)"
+    },
+    {
+      "plugin": "Fallout4.esm",
+      "formId": "0x1CC2A6",
+      "slots": [
+        2
+      ],
+      "targetTypes": [
+        "weapon"
+      ],
+      "craftingAssociation": "weapon",
+      "_reason": "mod_Legendary_Weapon_Criticals (Lucky Weapon)"
+    },
+    {
+      "plugin": "Fallout4.esm",
+      "formId": "0x1CC2AB",
+      "slots": [
+        1
+      ],
+      "targetTypes": [
+        "weapon"
+      ],
+      "craftingAssociation": "weapon",
+      "_reason": "mod_Legendary_Weapon_Damage (Powerful)"
+    },
+    {
+      "plugin": "Fallout4.esm",
+      "formId": "0x1CC2AC",
+      "slots": [
+        1
+      ],
+      "targetTypes": [
+        "weapon"
+      ],
+      "craftingAssociation": "ranged",
+      "_reason": "mod_Legendary_Weapon_UnlimitedAmmoCapacity (Never Ending)"
+    },
+    {
+      "plugin": "Fallout4.esm",
+      "formId": "0x1CC469",
+      "slots": [
+        2
+      ],
+      "targetTypes": [
+        "weapon"
+      ],
+      "craftingAssociation": "weapon",
+      "_reason": "mod_Legendary_Weapon_RadiationDamage (Irradiated)"
+    },
+    {
+      "plugin": "Fallout4.esm",
+      "formId": "0x1CF57C",
+      "slots": [
+        2
+      ],
+      "targetTypes": [
+        "armor"
+      ],
+      "craftingAssociation": "armor",
+      "_reason": "mod_Legendary_Armor_Agility_and_Perception (Cunning)"
+    },
+    {
+      "plugin": "Fallout4.esm",
+      "formId": "0x1CF57D",
+      "slots": [
+        2
+      ],
+      "targetTypes": [
+        "armor"
+      ],
+      "craftingAssociation": "armor",
+      "_reason": "mod_Legendary_Armor_Charisma_and_Intelligence (Sharp)"
+    },
+    {
+      "plugin": "Fallout4.esm",
+      "formId": "0x1CF57E",
+      "slots": [
+        2
+      ],
+      "targetTypes": [
+        "armor"
+      ],
+      "craftingAssociation": "armor",
+      "_reason": "mod_Legendary_Armor_Luck (Lucky)"
+    },
+    {
+      "plugin": "Fallout4.esm",
+      "formId": "0x1CF57F",
+      "slots": [
+        2
+      ],
+      "targetTypes": [
+        "armor"
+      ],
+      "craftingAssociation": "armor",
+      "_reason": "mod_Legendary_Armor_Strength_and_Endurance (Fortifying)"
+    },
+    {
+      "plugin": "Fallout4.esm",
+      "formId": "0x1E7173",
+      "slots": [
+        2
+      ],
+      "targetTypes": [
+        "weapon"
+      ],
+      "craftingAssociation": "ranged",
+      "_reason": "mod_Legendary_Weapon_IncendiaryBullets (Incendiary)"
+    },
+    {
+      "plugin": "Fallout4.esm",
+      "formId": "0x1E7C20",
+      "slots": [
+        2
+      ],
+      "targetTypes": [
+        "weapon"
+      ],
+      "craftingAssociation": "weapon",
+      "_reason": "mod_Legendary_Weapon_Bleed (Wounding)"
+    },
+    {
+      "plugin": "Fallout4.esm",
+      "formId": "0x1E81AB",
+      "slots": [
+        2
+      ],
+      "targetTypes": [
+        "weapon"
+      ],
+      "craftingAssociation": "weapon",
+      "_reason": "mod_Legendary_Weapon_ChanceToStagger (Staggering)"
+    },
+    {
+      "plugin": "Fallout4.esm",
+      "formId": "0x1ED37E",
+      "slots": [
+        2
+      ],
+      "targetTypes": [
+        "weapon"
+      ],
+      "craftingAssociation": "weapon",
+      "_reason": "mod_Legendary_Weapon_OnCritRefillAP (Relentless)"
+    },
+    {
+      "plugin": "Fallout4.esm",
+      "formId": "0x1F1048",
+      "slots": [
+        2
+      ],
+      "targetTypes": [
+        "weapon"
+      ],
+      "craftingAssociation": "weapon",
+      "_reason": "mod_Legendary_Weapon_Cripple (Kneecapper)"
+    },
+    {
+      "plugin": "Fallout4.esm",
+      "formId": "0x1F1C2F",
+      "slots": [
+        2
+      ],
+      "targetTypes": [
+        "armor"
+      ],
+      "craftingAssociation": "armor",
+      "_reason": "mod_Legendary_Armor_Speed (Sprinter's)"
+    },
+    {
+      "plugin": "Fallout4.esm",
+      "formId": "0x1F1D62",
+      "slots": [
+        2
+      ],
+      "targetTypes": [
+        "armor"
+      ],
+      "craftingAssociation": "armor",
+      "_reason": "mod_Legendary_Armor_APCost (VATS Enhanced)"
+    },
+    {
+      "plugin": "Fallout4.esm",
+      "formId": "0x1F1E47",
+      "slots": [
+        2
+      ],
+      "targetTypes": [
+        "armor"
+      ],
+      "craftingAssociation": "armor",
+      "_reason": "mod_Legendary_Armor_ReflectDamage (Punishing)"
+    },
+    {
+      "plugin": "Fallout4.esm",
+      "formId": "0x1F2D3D",
+      "slots": [
+        1
+      ],
+      "targetTypes": [
+        "armor"
+      ],
+      "craftingAssociation": "armor",
+      "_reason": "mod_Legendary_Armor_LowHealthSlowTime (Martyr's)"
+    },
+    {
+      "plugin": "Fallout4.esm",
+      "formId": "0x1F3A49",
+      "slots": [
+        2
+      ],
+      "targetTypes": [
+        "armor"
+      ],
+      "craftingAssociation": "armor",
+      "_reason": "mod_Legendary_Armor_Disarm (Duelist's)"
+    },
+    {
+      "plugin": "Fallout4.esm",
+      "formId": "0x1F4426",
+      "slots": [
+        1
+      ],
+      "targetTypes": [
+        "weapon"
+      ],
+      "craftingAssociation": "weapon",
+      "_reason": "mod_Legendary_Weapon_ArmorPenetrating (Penetrating)"
+    },
+    {
+      "plugin": "Fallout4.esm",
+      "formId": "0x1F5479",
+      "slots": [
+        2
+      ],
+      "targetTypes": [
+        "weapon"
+      ],
+      "craftingAssociation": "weapon",
+      "_reason": "mod_Legendary_Weapon_Cryo (Freezing)"
+    },
+    {
+      "plugin": "Fallout4.esm",
+      "formId": "0x1F57E2",
+      "slots": [
+        2
+      ],
+      "targetTypes": [
+        "weapon"
+      ],
+      "craftingAssociation": "melee",
+      "_reason": "mod_Legendary_Weapon_LessDamageBlockSprint (Cavalier's)"
+    },
+    {
+      "plugin": "Fallout4.esm",
+      "formId": "0x1F5995",
+      "slots": [
+        2
+      ],
+      "targetTypes": [
+        "weapon"
+      ],
+      "craftingAssociation": "melee",
+      "_reason": "mod_Legendary_Weapon_LessDamageStandStill (Sentinel's)"
+    },
+    {
+      "plugin": "Fallout4.esm",
+      "formId": "0x1F6AD4",
+      "slots": [
+        2
+      ],
+      "targetTypes": [
+        "weapon"
+      ],
+      "craftingAssociation": "weapon",
+      "_reason": "mod_Legendary_Weapon_Frenzy (Enraging)"
+    },
+    {
+      "plugin": "Fallout4.esm",
+      "formId": "0x1F7B8A",
+      "slots": [
+        1
+      ],
+      "targetTypes": [
+        "weapon"
+      ],
+      "craftingAssociation": "ranged",
+      "_reason": "mod_Legendary_Weapon_DamageLimbRecoil (Violent)"
+    },
+    {
+      "plugin": "Fallout4.esm",
+      "formId": "0x1F9B4D",
+      "slots": [
+        2
+      ],
+      "targetTypes": [
+        "weapon"
+      ],
+      "craftingAssociation": "ranged",
+      "_reason": "mod_Legendary_Weapon_PlasmaBullets (Plasma Infused)"
+    }
+  ],
+  "excludeEffects": [
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x7AC88E",
+      "_reason": "zzz_PARENT_mod_Legendary_Weapon_STABILIZERS"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x606262",
+      "_reason": "ZZZ_mod_Legendary_PowerArmor1_LowHealthIncreasesStats"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x631CE7",
+      "_reason": "zzz_mod_Legendary_PowerArmor4_Collector_old"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x631CE5",
+      "_reason": "zzz_mod_Legendary_Armor4_Collector_old"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x4E89B2",
+      "_reason": "zzz_mod_Legendary_Armor_LessDMGGhouls"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x8A9FD1",
+      "_reason": "zzz_mod_Legendary_Armor3_Weight"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x8A9FD2",
+      "_reason": "zzz_mod_Legendary_PowerArmor3_Weight"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x83DA61",
+      "_reason": "zzz_BOUNTY_mod_Legendary_Armor1_Feral"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x606271",
+      "_reason": "zzz_mod_Legendary_PowerArmor1_Weightless"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x849317",
+      "_reason": "zzz_BOUNTY_mod_Legendary_Weapon2_Guns_Rebate"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x606272",
+      "_reason": "zzz_mod_Legendary_PowerArmor3_ReducedLimbDamage"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x692275",
+      "_reason": "zzz_mod_Legendary_Weapon1_Guns_AmmoCapacity4x_coldshoulder"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x83DA6D",
+      "_reason": "zzz_BOUNTY_mod_Legendary_Weapon2_Insane"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x849313",
+      "_reason": "zzz_BOUNTY_mod_Legendary_Armor2_Jagged"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x425E28",
+      "_reason": "mod_Legendary_Weapon2_Guns_ExplosiveBullets_Shotgun_LEGACY"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x527F8B",
+      "_reason": "mod_Legendary_Weapon1_CritsHealGroup_LEGACY"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x6D3C68",
+      "_reason": "zzz_mod_Legendary_Weapon3_Guns_ReloadSpeed_CircuitBreaker"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x4F5778",
+      "_reason": "zzz_mod_Legendary_Weapon4_Poison"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x8493E8",
+      "_reason": "zzz_BOUNTY_mod_Legendary_PowerArmor2_Jagged"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x84D521",
+      "_reason": "zzz_mod_Legendary_Weapon3_HealingSpear"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x83DA5E",
+      "_reason": "zzz_BOUNTY_mod_Legendary_Armor1_Recollecting"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x83DA66",
+      "_reason": "zzz_BOUNTY_mod_Legendary_Armor2_Insane"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x83DA72",
+      "_reason": "zzz_BOUNTY_mod_Legendary_Weapon1_Recollecting"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x83E315",
+      "_reason": "zzz_BOUNTY_mod_Legendary_PowerArmor1_Feral"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x83DA69",
+      "_reason": "zzz_BOUNTY_mod_Legendary_Weapon3_MadScientist"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x4E89B6",
+      "_reason": "zzz_mod_Legendary_Armor_MaxHealth"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x83DA5F",
+      "_reason": "zzz_BOUNTY_mod_Legendary_Armor3_SelfRepair"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x4392CD",
+      "_reason": "zzz_mod_Legendary_Weapon1_Guns_AmmoCapacity2x"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x5299ED",
+      "_reason": "zzz_mod_Legendary_Weapon1_Knockback"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x606E7A",
+      "_reason": "zzz_mod_Legendary_Weapon1_DamageViaCarryWeight"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x849316",
+      "_reason": "zzz_BOUNTY_mod_Legendary_Weapon2_Melee_Pulsating"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x4F5776",
+      "_reason": "zzz_mod_Legendary_Weapon2_RadiationDamage"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x83DA68",
+      "_reason": "zzz_BOUNTY_mod_Legendary_Weapon3_SelfRepair"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x83DA75",
+      "_reason": "zzz_BOUNTY_mod_Legendary_Weapon3_Healthy"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x525401",
+      "_reason": "zzz_mod_Legendary_Weapon4_Cripple"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x79297E",
+      "_reason": "zzz_WIP4_mod_Legendary_Weapon4_Slayers"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x5299FE",
+      "_reason": "zzz_mod_Legendary_Weapon4_Guns_CritFreeze"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x5FF604",
+      "_reason": "zzz_mod_Legendary_Weapon4_Crafting"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x525400",
+      "_reason": "zzz_mod_Legendary_Weapon4_Stagger"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x527F6C",
+      "_reason": "zzz_mod_Legendary_Weapon4_Guns_CritFrenzy"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x1A7AB2",
+      "_reason": "zzz_mod_Legendary_Weapon4_Melee_BlockIrradiates"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x1A7B80",
+      "_reason": "zzz_mod_Legendary_Weapon4_Melee_BlockFreeze"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x4ED02F",
+      "_reason": "zzz_mod_Legendary_Weapon4_Bleed"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x1A7B88",
+      "_reason": "zzz_mod_Legendary_Weapon4_Melee_BlockElectrocutes"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x1A7AF6",
+      "_reason": "zzz_mod_Legendary_Weapon4_Melee_BlockFrenzies"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x527F6D",
+      "_reason": "zzz_mod_Legendary_Weapon4_Melee_BlockBurns"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x609C47",
+      "_reason": "zzz_mod_Legendary_Armor1_ResistancesProportionalCarryWeight"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x527F74",
+      "_reason": "zzz_mod_Legendary_Armor2_Speed"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x83DA64",
+      "_reason": "zzz_BOUNTY_mod_Legendary_Armor3_MadScientist"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x83DA65",
+      "_reason": "zzz_BOUNTY_mod_Legendary_Armor3_Glowing"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x62B363",
+      "_reason": "zzz_mod_Legendary_Armor4_CarryWeight"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x62B79C",
+      "_reason": "zzz_mod_Legendary_Armor4_Elemental"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x62D864",
+      "_reason": "zzz_mod_Legendary_Armor4_MaxAP"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x634707",
+      "_reason": "zzz_mod_Legendary_Armor4_ReduceEnemyResists"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x62AFED",
+      "_reason": "zzz_mod_Legendary_Armor4_Collectors"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x633E8C",
+      "_reason": "zzz_mod_Legendary_Armor4_Daredevils"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x631CE6",
+      "_reason": "zzz_mod_Legendary_Armor4_IncreaseAllyResists"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x62B7AA",
+      "_reason": "zzz_mod_Legendary_Armor4_Elusive"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x6337E7",
+      "_reason": "zzz_mod_Legendary_Armor4_IncreaseAPRegen"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x4EE54B",
+      "_reason": "zzz_mod_Legendary_Armor4_ReflectMelee"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x5FF600",
+      "_reason": "zzz_mod_Legendary_Armor4_Crafting"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x849314",
+      "_reason": "zzz_BOUNTY_mod_Legendary_Armor4_Savage"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x527F81",
+      "_reason": "zzz_mod_Legendary_Armor4_OnMeleeDisarm"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x84B66E",
+      "_reason": "zzz_BOUNTY_mod_Legendary_Armor4_Barbarian"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x52BDC2",
+      "_reason": "zzz_mod_Legendary_Armor4_ReflectProjectiles"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x527F7D",
+      "_reason": "zzz_mod_Legendary_Armor4_OnMeleeHitFreeze"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x527F7F",
+      "_reason": "zzz_mod_Legendary_Armor4_OnMeleeHitBurn"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x527F82",
+      "_reason": "zzz_mod_Legendary_Armor4_APCost"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x52BDC7",
+      "_reason": "zzz_mod_Legendary_Armor5_Health"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x52BDC8",
+      "_reason": "zzz_mod_Legendary_Armor5_AP"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x52BDC5",
+      "_reason": "zzz_mod_Legendary_Armor5_Resistance"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x609C48",
+      "_reason": "zzz_mod_Legendary_PowerArmor1_ResistancesProportionalCarryWeight"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x8493EA",
+      "_reason": "zzz_mod_Legendary_PowerArmor2_Fierce"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x86EFBE",
+      "_reason": "zzz_BOUNTY_mod_Legendary_PowerArmor3_Reflex"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x83E317",
+      "_reason": "zzz_BOUNTY_mod_Legendary_PowerArmor3_Glowing"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x62B362",
+      "_reason": "zzz_mod_Legendary_PowerArmor4_CarryWeight"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x5FF603",
+      "_reason": "zzz_mod_Legendary_PowerArmor4_Crafting"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x62D863",
+      "_reason": "zzz_mod_Legendary_PowerArmor4_MaxAP"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x8493E9",
+      "_reason": "zzz_BOUNTY_mod_Legendary_PowerArmor4_Savage"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x634708",
+      "_reason": "zzz_mod_Legendary_PowerArmor4_ReduceEnemyResists"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x84B66D",
+      "_reason": "zzz_BOUNTY_mod_Legendary_PowerArmor4_Barbarian"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x62DC24",
+      "_reason": "zzz_mod_Legendary_PowerArmor4_Collectors"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x631CE8",
+      "_reason": "zzz_mod_Legendary_PowerArmor4_IncreaseAllyResists"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x62B79D",
+      "_reason": "zzz_mod_Legendary_PowerArmor4_Elemental"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x6337E8",
+      "_reason": "zzz_mod_Legendary_PowerArmor4_IncreaseAPRegen"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x633E8D",
+      "_reason": "zzz_mod_Legendary_PowerArmor4_Daredevils"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x62B7AB",
+      "_reason": "zzz_mod_Legendary_PowerArmor4_Elusive"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x6215A3",
+      "_reason": "TEMPLATE_Mod_Legendary_PowerArmor_Prefix_"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x6215A4",
+      "_reason": "TEMPLATE_Mod_Legendary_Armor_Prefix_"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x6215A5",
+      "_reason": "TEMPLATE_Mod_Legendary_Weapon_Melee_Prefix_"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x6215A6",
+      "_reason": "TEMPLATE_Mod_Legendary_Weapon_Ranged_Prefix_"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x63E38C",
+      "_reason": "DEL_E08A_mod_melee_GulperSmacker_Blade_Null"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x647231",
+      "_reason": "DEL_E08A_mod_melee_GulperSmacker_Shaft_Null"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x64EFF9",
+      "_reason": "DEL_mod_Custom_GulperSmacker"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x674C8B",
+      "_reason": "DEL_E09A_mod_melee_RatBat_Default"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x6F2856",
+      "_reason": "DEL_XPD_AC_mod_melee_DeathclawGauntlet_Material_Overgrown"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x792978",
+      "_reason": "DEL_WIP4_mod_Legendary_Weapon4_Deadly"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x79297D",
+      "_reason": "DEL_WIP4_mod_Legendary_Weapon4_Duelists"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x792986",
+      "_reason": "DEL_WIP4_mod_Legendary_Weapon4_Guns_SuperResilient"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x79298A",
+      "_reason": "DEL_WIP4_mod_Legendary_Weapon4_Melee_Stunning"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x792A24",
+      "_reason": "DEL_WIP4_mod_Legendary_Armor4_AeroFlight"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x792A27",
+      "_reason": "DEL_WIP4_mod_Legendary_PowerArmor4_AutoRepair"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x792A2F",
+      "_reason": "DEL_WIP4_mod_Legendary_Armor4_Moneybags"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x792A32",
+      "_reason": "DEL_WIP4_mod_Legendary_Armor4_Polished"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x792A38",
+      "_reason": "DEL_WIP4_mod_Legendary_Armor4_StaggerProof"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x793E56",
+      "_reason": "DEL_RD01_Mod_PowerArmor_EnclaveVulcan_Helmet_Headlamp_Laser"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x793E57",
+      "_reason": "DEL_RD01_Mod_PowerArmor_EnclaveVulcan_Helmet_Headlamp_Laser_Selector"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x796643",
+      "_reason": "DEL_RD01_Mod_Custom_UltraciteTerrorSword_Appearance"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x7A74C3",
+      "_reason": "DEL_WIP4_mod_Legendary_PowerArmor4_Moneybags"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x7A74C5",
+      "_reason": "DEL_WIP4_mod_Legendary_PowerArmor4_AeroFlight"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x7A74CF",
+      "_reason": "DEL_WIP4_mod_Legendary_PowerArmor4_Polished"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x7AC9DA",
+      "_reason": "DEL_WIP4_mod_Legendary_Weapon4_Guns_Toppers"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x864CBC",
+      "_reason": "DEL_mod_Nitro_cylinder_4Shot"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x864CBD",
+      "_reason": "DEL_mod_Nitro_cylinder_6Shot"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x864CBE",
+      "_reason": "DEL_mod_Nitro_emptybullet_4Shot"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x864CBF",
+      "_reason": "DEL_mod_Nitro_emptybullet_6Shot"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x864CC0",
+      "_reason": "DEL_mod_Nitro_speedbullet_4Shot"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x864CC1",
+      "_reason": "DEL_mod_Nitro_speedbullet_6Shot"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x864CC2",
+      "_reason": "DEL_mod_Nitro_speedloader_4Shot"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x864CC3",
+      "_reason": "DEL_mod_Nitro_speedloader_6Shot"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x8B3A20",
+      "_reason": "DEL_mod_Hogsplitter_Weapon_Paint_Rusted"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x8B7CDC",
+      "_reason": "DEL_mod_melee_HogSplitter_Base_Grognak_Handle"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x4E89AD",
+      "_reason": "TEST_mod_Legendary_Weapon_VATSGun"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x4E89AE",
+      "_reason": "zzz_mod_Legendary_Weapon_IronSightsIncreaseDamageResist"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x4E89B4",
+      "_reason": "TEST_mod_Legendary_Armor_LessDamageStandStill"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x606A19",
+      "_reason": "zzzmod_Legendary_Weapon3_Rugged"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x62AFDB",
+      "_reason": "ZZZ_mod_Legendary_Weapon_Ranged4_BloodHealer"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x62D31D",
+      "_reason": "ZZZ_mod_Legendary_Weapon_Ranged4_CheerLeader"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x6316B1",
+      "_reason": "zzz_mod_Legendary_Weapon_Melee4_Warmongers"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x6316B2",
+      "_reason": "zzz_mod_Legendary_Weapon_Ranged4_Warmongers"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x6330F3",
+      "_reason": "ZZZ_mod_Legendary_Weapon_Melee4_BloodHealer"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x6330F4",
+      "_reason": "ZZZ_mod_Legendary_Weapon_Melee4_CheerLeader"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x63367D",
+      "_reason": "ZZZ_mod_Legendary_Weapon_Melee4_HeavyHitters"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x6337C6",
+      "_reason": "ZZZ_mod_Legendary_Weapon_Ranged4_Bruisers"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x63384F",
+      "_reason": "ZZZ_mod_Legendary_Weapon_Melee4_CriticalHealers"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x633850",
+      "_reason": "ZZZ_mod_Legendary_Weapon_Ranged4_CriticalHealers"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x6344F9",
+      "_reason": "ZZZ_mod_Legendary_Weapon_Melee4_Scavengers"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x6344FC",
+      "_reason": "ZZZ_mod_Legendary_Weapon_Ranged4_Scavengers"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x634709",
+      "_reason": "ZZZ_mod_Legendary_Weapon_Melee4_IncreaseAttackSpeedOnKill"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x6E1315",
+      "_reason": "zzz_mod_Legendary_CircuitBreaker_AntiArmor"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x6EBCD5",
+      "_reason": "mod_Custom_CircuitBreaker_Effect"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x72A8C1",
+      "_reason": "zzz_mod_Incinerator_Gourmand"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x7CFAAB",
+      "_reason": "mod_Custom_Doolin_UltraReloadSpeed"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x7CFAAC",
+      "_reason": "mod_custom_Doolin"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x7D1147",
+      "_reason": "mod_Custom_EatTheRich"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x80F7F8",
+      "_reason": "DEL_mod_Legendary_Armor4_Rebounders"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x80F855",
+      "_reason": "DEL_mod_Legendary_Armor4_Crusaders"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x80F9C2",
+      "_reason": "DEL_mod_Legendary_Armor4_Metabolic"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x811393",
+      "_reason": "DEL_P62_mod_Legendary_Weapon4_Satiated"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x812022",
+      "_reason": "DEL_mod_Legendary_Weapon4_Guns_Ruiners"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x82068D",
+      "_reason": "mod_Custom_Legendary_WarBloodied"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x83BD87",
+      "_reason": "Burn_Bounty_mod_Custom_ExtraDamage20Percent"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x83BD89",
+      "_reason": "Burn_Bounty_mod_Custom_ExtraDamagex5"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x83E0F2",
+      "_reason": "Burn_Bounty_mod_Custom_ExtraDamage25Percent"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x83F270",
+      "_reason": "Burn_Bounty_mod_Custom_ExtraDamagex4"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x88FCE8",
+      "_reason": "Bounty_mod_Custom_QuadLegendary2"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x8A5E5F",
+      "_reason": "Burn_Bounty_mod_Custom_ExtraDamagex6"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x8A74B9",
+      "_reason": "Burn_Bounty_mod_Custom_FuriousFragility"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x8A8635",
+      "_reason": "RTSV_Bounty_mod_Custom_Conductor_RadioWaves"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x8C025F",
+      "_reason": "RTSV_Bounty_mod_Custom_Chainer_StartChain"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x8E7C20",
+      "_reason": "ZZZ_HIDE_mod_Legendary_Armor4_OverLoaders"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x8EA8F2",
+      "_reason": "ZZZ_HIDE_mod_Legendary_Armor4_Voltaic"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x91989E",
+      "_reason": "mod_Custom_Legendary_RedTerrorBloodied"
+    }
+  ],
+  "rankAbilities": [
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x2129BD",
+      "rank": 1,
+      "allowedKeywords": "SeventySix.esm|0x2129C2"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x2129BE",
+      "rank": 1,
+      "allowedKeywords": "SeventySix.esm|0x2129C3"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x2129BF",
+      "rank": 2,
+      "allowedKeywords": "SeventySix.esm|0x2129C4"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x2129C0",
+      "rank": 2,
+      "allowedKeywords": "SeventySix.esm|0x2129C5"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x2129C1",
+      "rank": 3,
+      "allowedKeywords": "SeventySix.esm|0x2129C6"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x79C389",
+      "rank": 3,
+      "allowedKeywords": "SeventySix.esm|0x7A0D2E"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x79C1DC",
+      "rank": 3,
+      "allowedKeywords": "SeventySix.esm|0x7A0D2C"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x79C1D9",
+      "rank": 4,
+      "allowedKeywords": "SeventySix.esm|0x7A0D2A"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x79C381",
+      "rank": 4,
+      "allowedKeywords": "SeventySix.esm|0x7A0D29"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x79C1D8",
+      "rank": 4,
+      "allowedKeywords": "SeventySix.esm|0x7A0D27"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x79C1DB",
+      "rank": 4,
+      "allowedKeywords": "SeventySix.esm|0x7A0D31"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x79C811",
+      "rank": 5,
+      "allowedKeywords": "SeventySix.esm|0x7A0D33"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x79C815",
+      "rank": 5,
+      "allowedKeywords": "SeventySix.esm|0x7A0D33"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x79C812",
+      "rank": 5,
+      "allowedKeywords": "SeventySix.esm|0x7A0D33"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x79C816",
+      "rank": 5,
+      "allowedKeywords": "SeventySix.esm|0x7A0D33"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x79C814",
+      "rank": 5,
+      "allowedKeywords": "SeventySix.esm|0x7A0D33"
+    }
+  ],
+  "abilities": [
+    {
+      "plugin": "B21_TalesFromAppalachia.esm",
+      "formId": "0xFFC443",
+      "label": "Volatile"
+    },
+    {
+      "plugin": "B21_TalesFromAppalachia.esm",
+      "formId": "0xFFD033",
+      "label": "Volatile"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x2129BF",
+      "label": "Explosive",
+      "explosive": true
+    },
+    {
+      "plugin": "B21_TalesFromAppalachia.esm",
+      "formId": "0xFFC441",
+      "label": "Freezing Touch"
+    },
+    {
+      "plugin": "B21_TalesFromAppalachia.esm",
+      "formId": "0xFFD031",
+      "label": "Freezing Touch"
+    },
+    {
+      "plugin": "B21_TalesFromAppalachia.esm",
+      "formId": "0xFFC440",
+      "label": "Active Camouflage"
+    },
+    {
+      "plugin": "B21_TalesFromAppalachia.esm",
+      "formId": "0xFFD030",
+      "label": "Active Camouflage"
+    },
+    {
+      "plugin": "B21_TalesFromAppalachia.esm",
+      "formId": "0xFFC442",
+      "label": "Resilient"
+    },
+    {
+      "plugin": "B21_TalesFromAppalachia.esm",
+      "formId": "0xFFD032",
+      "label": "Resilient"
+    },
+    {
+      "plugin": "B21_TalesFromAppalachia.esm",
+      "formId": "0xFFC444",
+      "label": "Toxic Blood"
+    },
+    {
+      "plugin": "B21_TalesFromAppalachia.esm",
+      "formId": "0xFFD034",
+      "label": "Toxic Blood"
+    },
+    {
+      "plugin": "B21_TalesFromAppalachia.esm",
+      "formId": "0xFFC445",
+      "label": "Group Regeneration"
+    },
+    {
+      "plugin": "B21_TalesFromAppalachia.esm",
+      "formId": "0xFFD036",
+      "label": "Group Regeneration"
+    },
+    {
+      "plugin": "B21_TalesFromAppalachia.esm",
+      "formId": "0xFFC446",
+      "label": "Swift-Footed"
+    },
+    {
+      "plugin": "B21_TalesFromAppalachia.esm",
+      "formId": "0xFFD035",
+      "label": "Swift-Footed"
+    },
+    {
+      "plugin": "B21_TalesFromAppalachia.esm",
+      "formId": "0xFFC447",
+      "label": "Danger Cloud"
+    },
+    {
+      "plugin": "B21_TalesFromAppalachia.esm",
+      "formId": "0xFFC448",
+      "label": "Reflective Skin"
+    },
+    {
+      "plugin": "B21_TalesFromAppalachia.esm",
+      "formId": "0xFFC470",
+      "label": "Savage Strike"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x2129BD",
+      "label": "Empowered"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x2129BE",
+      "label": "Accurate"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x2129C0",
+      "label": "Poisonous"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x2129C1",
+      "label": "Radioactive"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x79C389",
+      "label": "Energetic"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x79C1DC",
+      "label": "Speed"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x79C1D9",
+      "label": "Burning"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x79C381",
+      "label": "Frenzy"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x79C1D8",
+      "label": "Cloaking"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x79C1DB",
+      "label": "Vampire"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x79C811",
+      "label": "Absorbing"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x79C815",
+      "label": "Absorbing"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x79C812",
+      "label": "Absorbing"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x79C816",
+      "label": "Absorbing"
+    },
+    {
+      "plugin": "SeventySix.esm",
+      "formId": "0x79C814",
+      "label": "Absorbing"
+    }
+  ],
+  "authoredRankValues": [
+    "SeventySix.esm|0x2129A2"
+  ]
+}

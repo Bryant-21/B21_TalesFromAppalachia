@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "condition_factions": {
+    "5641B8:SeventySix.esm": "VeryBroken",
+    "85A330:SeventySix.esm": "VeryBroken",
+    "3FE94A:SeventySix.esm": "VeryBroken",
+    "7F0A52:SeventySix.esm": "VeryBroken",
+    "788AFD:SeventySix.esm": "SpecialtyVendor",
+    "844093:SeventySix.esm": "SpecialtyVendor",
+    "596732:SeventySix.esm": "SpecialtyVendor"
+  },
+  "specialty_vendors": {
+    "npcs": ["SeventySix.esm:37D9D3"]
+  }
+}

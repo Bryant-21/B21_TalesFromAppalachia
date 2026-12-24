@@ -1,0 +1,270 @@
+{
+  "version": 1,
+  "members": [
+    {
+      "form": "SeventySix.esm:17DBD6",
+      "network": "stash",
+      "join": "built"
+    },
+    {
+      "form": "SeventySix.esm:568F9E",
+      "network": "scrap",
+      "join": "built"
+    },
+    {
+      "form": "SeventySix.esm:67B2F0",
+      "network": "ammo",
+      "join": "built"
+    },
+    {
+      "form": "SeventySix.esm:17DBEB",
+      "network": "stash",
+      "join": "anywhere"
+    },
+    {
+      "form": "SeventySix.esm:50C250",
+      "network": "stash",
+      "join": "anywhere"
+    },
+    {
+      "form": "SeventySix.esm:50EB1E",
+      "network": "stash",
+      "join": "anywhere"
+    },
+    {
+      "form": "SeventySix.esm:50EB1B",
+      "network": "stash",
+      "join": "anywhere"
+    },
+    {
+      "form": "SeventySix.esm:4517AE",
+      "network": "stash",
+      "join": "anywhere"
+    },
+    {
+      "form": "SeventySix.esm:4517AC",
+      "network": "stash",
+      "join": "anywhere"
+    },
+    {
+      "form": "SeventySix.esm:467582",
+      "network": "stash",
+      "join": "anywhere"
+    },
+    {
+      "form": "SeventySix.esm:467583",
+      "network": "stash",
+      "join": "anywhere"
+    },
+    {
+      "form": "SeventySix.esm:467584",
+      "network": "stash",
+      "join": "anywhere"
+    },
+    {
+      "form": "SeventySix.esm:538628",
+      "network": "stash",
+      "join": "anywhere"
+    },
+    {
+      "form": "SeventySix.esm:3FA7B2",
+      "network": "stash",
+      "join": "anywhere"
+    },
+    {
+      "form": "SeventySix.esm:56EFD2",
+      "network": "stash",
+      "join": "anywhere"
+    },
+    {
+      "form": "SeventySix.esm:58645E",
+      "network": "stash",
+      "join": "anywhere"
+    },
+    {
+      "form": "SeventySix.esm:593D28",
+      "network": "stash",
+      "join": "anywhere"
+    },
+    {
+      "form": "SeventySix.esm:5A242F",
+      "network": "stash",
+      "join": "anywhere"
+    },
+    {
+      "form": "SeventySix.esm:5A5AD5",
+      "network": "stash",
+      "join": "anywhere"
+    },
+    {
+      "form": "SeventySix.esm:5AD97E",
+      "network": "stash",
+      "join": "anywhere"
+    },
+    {
+      "form": "SeventySix.esm:5C766C",
+      "network": "stash",
+      "join": "anywhere"
+    },
+    {
+      "form": "SeventySix.esm:5D0F11",
+      "network": "stash",
+      "join": "anywhere"
+    },
+    {
+      "form": "SeventySix.esm:5DC187",
+      "network": "stash",
+      "join": "anywhere"
+    },
+    {
+      "form": "SeventySix.esm:5EE3E4",
+      "network": "stash",
+      "join": "anywhere"
+    },
+    {
+      "form": "SeventySix.esm:5F0032",
+      "network": "stash",
+      "join": "anywhere"
+    },
+    {
+      "form": "SeventySix.esm:5F0D20",
+      "network": "stash",
+      "join": "anywhere"
+    },
+    {
+      "form": "SeventySix.esm:417B93",
+      "network": "stash",
+      "join": "anywhere"
+    },
+    {
+      "form": "SeventySix.esm:417B92",
+      "network": "stash",
+      "join": "anywhere"
+    },
+    {
+      "form": "SeventySix.esm:417B91",
+      "network": "stash",
+      "join": "anywhere"
+    },
+    {
+      "form": "SeventySix.esm:32E1E8",
+      "network": "stash",
+      "join": "anywhere"
+    },
+    {
+      "form": "SeventySix.esm:002089",
+      "network": "stash",
+      "join": "built"
+    },
+    {
+      "form": "SeventySix.esm:20C297",
+      "network": "stash",
+      "join": "built"
+    },
+    {
+      "form": "SeventySix.esm:20C299",
+      "network": "stash",
+      "join": "built"
+    },
+    {
+      "form": "SeventySix.esm:0182CE",
+      "network": "stash",
+      "join": "built"
+    },
+    {
+      "form": "SeventySix.esm:5441C9",
+      "network": "stash",
+      "join": "built"
+    },
+    {
+      "form": "SeventySix.esm:5441CA",
+      "network": "stash",
+      "join": "built"
+    },
+    {
+      "form": "SeventySix.esm:5441CB",
+      "network": "stash",
+      "join": "built"
+    },
+    {
+      "form": "SeventySix.esm:5C8A40",
+      "network": "stash",
+      "join": "built"
+    },
+    {
+      "form": "SeventySix.esm:0304AA",
+      "network": "stash",
+      "join": "built"
+    },
+    {
+      "form": "SeventySix.esm:11CEED",
+      "network": "stash",
+      "join": "built"
+    },
+    {
+      "form": "SeventySix.esm:5EDA75",
+      "network": "stash",
+      "join": "built"
+    },
+    {
+      "form": "SeventySix.esm:568F9D",
+      "network": "scrap",
+      "join": "built"
+    },
+    {
+      "form": "SeventySix.esm:5FAB9A",
+      "network": "scrap",
+      "join": "built"
+    },
+    {
+      "form": "SeventySix.esm:67B2ED",
+      "network": "ammo",
+      "join": "built"
+    },
+    {
+      "form": "SeventySix.esm:67B2EE",
+      "network": "ammo",
+      "join": "built"
+    },
+    {
+      "form": "SeventySix.esm:6C20B6",
+      "network": "ammo",
+      "join": "built"
+    },
+    {
+      "form": "SeventySix.esm:6F650B",
+      "network": "ammo",
+      "join": "built"
+    },
+    {
+      "form": "SeventySix.esm:76CD36",
+      "network": "ammo",
+      "join": "built"
+    },
+    {
+      "form": "SeventySix.esm:7817EC",
+      "network": "ammo",
+      "join": "built"
+    },
+    {
+      "form": "SeventySix.esm:79B2E4",
+      "network": "ammo",
+      "join": "built"
+    },
+    {
+      "form": "SeventySix.esm:82E188",
+      "network": "ammo",
+      "join": "built"
+    },
+    {
+      "form": "SeventySix.esm:852E70",
+      "network": "ammo",
+      "join": "built"
+    },
+    {
+      "form": "SeventySix.esm:89D697",
+      "network": "ammo",
+      "join": "built"
+    }
+  ]
+}

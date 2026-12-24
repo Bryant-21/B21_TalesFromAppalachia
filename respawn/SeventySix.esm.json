@@ -1,0 +1,131 @@
+{
+  "version": 1,
+  "default": "SeventySix.esm:365BCC",
+  "styles": [
+    {
+      "form": "SeventySix.esm:365BCC",
+      "label": "Paper Bag",
+      "assets": [
+        "Materials/SetDressing/BrownBag01/BrownBag01.bgsm",
+        "Textures/SetDressing/BrownBag01/BrownBag01_d.dds",
+        "Textures/SetDressing/BrownBag01/BrownBag01_n.dds"
+      ]
+    },
+    {
+      "form": "SeventySix.esm:581F20",
+      "label": "Jack O'Lantern"
+    },
+    {
+      "form": "SeventySix.esm:581F3A",
+      "label": "Meat Pile"
+    },
+    {
+      "form": "SeventySix.esm:584A32",
+      "label": "Guts"
+    },
+    {
+      "form": "SeventySix.esm:58972A",
+      "label": "Gravestone"
+    },
+    {
+      "form": "SeventySix.esm:591412",
+      "label": "Raider"
+    },
+    {
+      "form": "SeventySix.esm:591414",
+      "label": "Settler"
+    },
+    {
+      "form": "SeventySix.esm:59D173",
+      "label": "Holiday Present"
+    },
+    {
+      "form": "SeventySix.esm:5A4DC9",
+      "label": "Pot o' Gold"
+    },
+    {
+      "form": "SeventySix.esm:5A4E0A",
+      "label": "Bowling Ball Bag"
+    },
+    {
+      "form": "SeventySix.esm:5AD156",
+      "label": "WWII Paratrooper Bag"
+    },
+    {
+      "form": "SeventySix.esm:5B0487",
+      "label": "Vintage Tacklebox"
+    },
+    {
+      "form": "SeventySix.esm:5B68D9",
+      "label": "Lunchpail"
+    },
+    {
+      "form": "SeventySix.esm:5C8E63",
+      "label": "Pink Purse"
+    },
+    {
+      "form": "SeventySix.esm:5C8E64",
+      "label": "Carry-On Bag"
+    },
+    {
+      "form": "SeventySix.esm:5C91CF",
+      "label": "Vault-Tec Duffel"
+    },
+    {
+      "form": "SeventySix.esm:5FB424",
+      "label": "Six Pack"
+    },
+    {
+      "form": "SeventySix.esm:65DE28",
+      "label": "Pittsburgh Signal Source"
+    },
+    {
+      "form": "SeventySix.esm:66917C",
+      "label": "Beacon Signal"
+    },
+    {
+      "form": "SeventySix.esm:68E8C4",
+      "label": "That's Mine"
+    },
+    {
+      "form": "SeventySix.esm:6ADF1F",
+      "label": "Popcorn"
+    },
+    {
+      "form": "SeventySix.esm:6C1F11",
+      "label": "Enclave Case"
+    },
+    {
+      "form": "SeventySix.esm:6D6471",
+      "label": "Army Issued Haversack"
+    },
+    {
+      "form": "SeventySix.esm:7745A5",
+      "label": "Broken Footlocker"
+    },
+    {
+      "form": "SeventySix.esm:787F73",
+      "label": "Flaming Paper Sack"
+    },
+    {
+      "form": "SeventySix.esm:78DB46",
+      "label": "Donut Box"
+    },
+    {
+      "form": "SeventySix.esm:7AE85F",
+      "label": "Mutated Guts"
+    },
+    {
+      "form": "SeventySix.esm:802257",
+      "label": "Drifter"
+    },
+    {
+      "form": "SeventySix.esm:82F71B",
+      "label": "Garrahan Lunchpail"
+    },
+    {
+      "form": "SeventySix.esm:859B48",
+      "label": "Worn Tackle Bag"
+    }
+  ]
+}

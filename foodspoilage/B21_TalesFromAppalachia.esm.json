@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "settings": {
+    "shared_stores": {
+      "refrigerator": "B21_TalesFromAppalachia.esm:FFF2F2",
+      "freezer": "B21_TalesFromAppalachia.esm:FFF2F3"
+    }
+  }
+}

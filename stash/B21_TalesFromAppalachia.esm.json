@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "turnOnStorage": true,
+  "homes": [
+    {
+      "network": "stash",
+      "form": "B21_TalesFromAppalachia.esm:FFF021"
+    },
+    {
+      "network": "scrap",
+      "form": "B21_TalesFromAppalachia.esm:FFF031"
+    },
+    {
+      "network": "ammo",
+      "form": "B21_TalesFromAppalachia.esm:FFF032"
+    }
+  ],
+  "members": [
+    {
+      "form": "B21_TalesFromAppalachia.esm:FFF064",
+      "network": "stash",
+      "join": "workshop"
+    },
+    {
+      "form": "B21_TalesFromAppalachia.esm:FFF01C",
+      "network": "scrap",
+      "join": "workshop"
+    },
+    {
+      "form": "B21_TalesFromAppalachia.esm:FFF030",
+      "network": "ammo",
+      "join": "workshop"
+    }
+  ]
+}
